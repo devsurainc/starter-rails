@@ -1,0 +1,7 @@
+/.git
+/log/*
+/tmp/*
+/public/assets
+/config/master.key
+/vendor/bundle
+/.bundle
